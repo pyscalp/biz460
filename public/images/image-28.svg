@@ -1,0 +1,7 @@
+<!-- public/images/gallery-1.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#FFD1DC"/>
+<path d="M100 150C100 120 120 100 150 100C180 100 200 120 200 150C200 180 180 200 150 200C120 200 100 180 100 150Z" fill="#FF6B6B"/>
+<path d="M200 150C200 120 220 100 250 100C280 100 300 120 300 150C300 180 280 200 250 200C220 200 200 180 200 150Z" fill="#FFC3A0"/>
+<text x="50%" y="50%" font-family="sans-serif" font-size="24" fill="#333333" text-anchor="middle" alignment-baseline="middle">Romantic Moment 1</text>
+</svg>

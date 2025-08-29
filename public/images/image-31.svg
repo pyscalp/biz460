@@ -1,0 +1,6 @@
+<!-- public/images/gallery-4.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#FF6B6B"/>
+<ellipse cx="200" cy="150" rx="100" ry="70" fill="#FFD1DC"/>
+<text x="50%" y="50%" font-family="sans-serif" font-size="24" fill="#333333" text-anchor="middle" alignment-baseline="middle">Romantic Moment 4</text>
+</svg>

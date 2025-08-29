@@ -1,0 +1,6 @@
+<!-- public/images/team-placeholder-3.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#FFD1DC"/>
+<path d="M100 50L150 150H50L100 50Z" fill="#FF6B6B"/>
+<text x="50%" y="50%" font-family="sans-serif" font-size="18" fill="#333333" text-anchor="middle" alignment-baseline="middle">Team Member 3</text>
+</svg>
